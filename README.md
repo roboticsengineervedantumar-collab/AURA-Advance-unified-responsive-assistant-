@@ -39,12 +39,11 @@ A.U.R.A. is currently under active development. Features and modules are being i
 
 To create an intelligent assistant that combines artificial intelligence, computer vision, robotics, and natural human-computer interaction into one unified Android experience.
 
-👨‍💻 Developer
+👨‍💻 Developer(A 15 years old boy)
 
 Created with curiosity, experimentation, and a passion for technology.
 
 A.U.R.A. | AURA LABS
 
 Intelligence. Innovation. Interaction.
-Created By a 15 years old boy. 
-"AI Generated"
+"In Development" 
