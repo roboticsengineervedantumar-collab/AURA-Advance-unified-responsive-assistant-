@@ -46,4 +46,4 @@ Created with curiosity, experimentation, and a passion for technology.
 A.U.R.A. | AURA LABS
 
 Intelligence. Innovation. Interaction.
-"In Development" 
+
