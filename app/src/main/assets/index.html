@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#02080d">
+<title>A.U.R.A.</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+<header class="topbar">
+  <div class="brand"><span class="brand-mark">A</span><div><strong>A.U.R.A.</strong><small>AURA LABS / SYSTEM ONLINE</small></div></div>
+  <div class="top-actions">
+    <button class="gesture-top-btn" id="gestureBtn" aria-label="Open gesture control">⌖ GESTURE</button>
+    <button class="icon-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+  </div>
+</header>
+
+<main id="homeScreen" class="screen active">
+<section class="reactor-stage">
+    <div class="reactor-label">QUANTUM ENERGY CORE <span>● STABLE</span></div>
+    <button class="reactor-button" id="reactorButton" aria-label="Expand or collapse module matrix">
+      <div class="reactor-halo"></div>
+      <svg class="reactor" viewBox="0 0 420 420" role="img" aria-label="AURA mechanical holographic energy reactor">
+        <defs>
+          <radialGradient id="coreGlow"><stop offset="0" stop-color="#ffffff"/><stop offset=".18" stop-color="#c9ffff"/><stop offset=".42" stop-color="#20f0e8"/><stop offset=".72" stop-color="#087f9b" stop-opacity=".65"/><stop offset="1" stop-color="#031b29" stop-opacity="0"/></radialGradient>
+          <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b8faff"/><stop offset=".22" stop-color="#236b7a"/><stop offset=".5" stop-color="#071c2a"/><stop offset=".78" stop-color="#42dce8"/><stop offset="1" stop-color="#0b3547"/></linearGradient>
+          <linearGradient id="cyanStroke"><stop stop-color="#eaffff"/><stop offset=".35" stop-color="#21e6f0"/><stop offset="1" stop-color="#0876bd"/></linearGradient>
+          <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        </defs>
+        <circle cx="210" cy="210" r="196" fill="none" stroke="#0b4656" stroke-width="1" stroke-dasharray="2 7"/>
+        <circle cx="210" cy="210" r="183" fill="none" stroke="url(#cyanStroke)" stroke-width="2" opacity=".8"/>
+        <circle cx="210" cy="210" r="172" fill="none" stroke="#1bc9d8" stroke-width="7" stroke-dasharray="52 8 18 8" opacity=".8"/>
+        <g class="outer-spin">
+          <circle cx="210" cy="210" r="157" fill="none" stroke="#78faff" stroke-width="1.5" stroke-dasharray="3 6"/>
+          <circle cx="210" cy="210" r="148" fill="none" stroke="url(#metal)" stroke-width="12" stroke-dasharray="38 8 12 8"/>
+          <circle cx="210" cy="210" r="132" fill="none" stroke="#1de6ed" stroke-width="2" stroke-dasharray="15 6 4 6" filter="url(#glow)"/>
+        </g>
+        <g class="inner-spin">
+          <circle cx="210" cy="210" r="116" fill="#041722" stroke="#5df8ff" stroke-width="3"/>
+          <circle cx="210" cy="210" r="103" fill="none" stroke="url(#metal)" stroke-width="14" stroke-dasharray="22 5"/>
+          <circle cx="210" cy="210" r="84" fill="none" stroke="#16c8dd" stroke-width="2" stroke-dasharray="4 5"/>
+        </g>
+        <g fill="url(#metal)" stroke="#8dfaff" stroke-width="1.4">
+          <path d="M198 65h24l10 35h-44z"/><path d="M198 320h24l10 35h-44z" transform="rotate(180 210 337)"/>
+          <path d="M65 198v24l35 10v-44z"/><path d="M320 198v24l35 10v-44z"/>
+          <path d="M108 91l19-13 25 25-23 17z"/><path d="M293 91l19-13-25 25-23 17z"/>
+          <path d="M108 329l19 13 25-25-23-17z"/><path d="M293 329l19 13-25-25-23-17z"/>
+        </g>
+        <g stroke="#b5ffff" stroke-width="2" fill="none" filter="url(#glow)">
+          <path d="M210 108v27M210 285v27M108 210h27M285 210h27"/>
+          <path d="M138 138l19 19M263 263l19 19M282 138l-19 19M157 263l-19 19"/>
+        </g>
+        <circle cx="210" cy="210" r="72" fill="url(#coreGlow)" filter="url(#glow)"/>
+        <circle cx="210" cy="210" r="45" fill="none" stroke="#eaffff" stroke-width="2" opacity=".9"/>
+        <circle cx="210" cy="210" r="30" fill="none" stroke="#ffffff" stroke-width="1" opacity=".8"/>
+        <circle cx="210" cy="210" r="12" fill="#f3ffff" filter="url(#glow)"/>
+        <g fill="#eaffff" filter="url(#glow)"><circle cx="210" cy="45" r="3"/><circle cx="375" cy="210" r="3"/><circle cx="210" cy="375" r="3"/><circle cx="45" cy="210" r="3"/></g>
+      </svg>
+    </button>
+    <div class="reactor-caption">TAP CORE TO TOGGLE MODULE MATRIX</div>
+    <div class="energy-readout"><span>OUTPUT</span><b>98.7%</b><i></i><span>FIELD STABLE</span></div>
+  </section>
+
+  <section id="moduleMatrix" class="inline-matrix" aria-hidden="true">
+  <div class="launcher-heading">
+    <div class="eyebrow">A.U.R.A. SYSTEM</div>
+  <section class="module-grid" id="moduleGrid">
+    <button class="module-card" data-module="assistant"><span>✧</span><b>AI CORE</b><small>Assistant</small></button>
+    <button class="module-card" data-module="vision"><span>⌖</span><b>VISION</b><small>Gesture control</small></button>
+    <button class="module-card" data-module="lab3d"><span>◇</span><b>3D LAB</b><small>3D workspace</small></button>
+    <button class="module-card" data-module="mathematics"><span>∑</span><b>MATHEMATICS</b><small>Math tools</small></button>
+    <button class="module-card" data-module="doodle"><span>✎</span><b>DOODLE</b><small>Sketch pad</small></button>
+    <button class="module-card" data-module="pcb"><span>▦</span><b>PCB DESIGNER</b><small>Circuit boards</small></button>
+    <button class="module-card" data-module="electronics"><span>⌁</span><b>ELECTRONICS</b><small>Electronics lab</small></button>
+    <button class="module-card" data-module="physics"><span>⚛</span><b>PHYSICS</b><small>Physics tools</small></button>
+    <button class="module-card" data-module="phone"><span>▯</span><b>PHONE</b><small>Device tools</small></button>
+    <button class="module-card" data-module="robotics"><span>⚙</span><b>ROBOTICS</b><small>Robotics lab</small></button>
+    <button class="module-card" data-module="measurement"><span>⌗</span><b>MEASUREMENT</b><small>Measurement tools</small></button>
+    <button class="module-card" data-module="devlab"><span>⌘</span><b>DEV LAB</b><small>Developer tools</small></button>
+    <button class="module-card" data-module="projects"><span>▤</span><b>PROJECTS</b><small>Project workspace</small></button>
+    <button class="module-card" data-module="experiments"><span>⟡</span><b>EXPERIMENTS</b><small>Experiment log</small></button>
+    <button class="module-card" data-module="command"><span>⌖</span><b>COMMAND</b><small>System commands</small></button>
+  </section>
+</section>
+
+  <section class="quick-grid">
+    <button class="module-tile" data-module="assistant"><span class="tile-icon">✧</span><span>AI CORE</span><small>Assistant interface</small></button>
+    <button class="module-tile" data-module="vision"><span class="tile-icon">⌖</span><span>VISION CONTROL</span><small>Gesture interface</small></button>
+    <button class="module-tile" data-module="lab3d"><span class="tile-icon">◇</span><span>3D LAB</span><small>3D workspace</small></button>
+    <button class="module-tile" data-module="robotics"><span class="tile-icon">⚙</span><span>ROBOTICS</span><small>Robotics workspace</small></button>
+  </section>
+</main>
+
+
+<main id="moduleScreen" class="screen module-screen">
+  <button class="back-btn" id="backBtn">← BACK TO COMMAND CENTER</button>
+  <div class="module-content"><div class="eyebrow">A.U.R.A. MODULE</div><h1 id="moduleTitle">AI CORE</h1><p id="moduleDescription">Module interface preview.</p><div class="module-panel" id="modulePanel">SYSTEM READY<br><small>This Day 1 build contains the interface foundation. Feature engines will be added in later builds.</small></div></div>
+</main>
+
+<nav class="side-nav" id="sideNav">
+  <div class="nav-head"><b>A.U.R.A.</b><button id="closeNav">✕</button></div>
+  <button data-screen="home">⌂ &nbsp; Command Center</button>
+  <button data-screen="assistant">✧ &nbsp; AI Core</button>
+  <button data-screen="vision">⌖ &nbsp; Vision Control</button>
+  <button data-screen="lab">◈ &nbsp; Laboratory</button>
+  <button data-screen="projects">▤ &nbsp; Projects</button>
+  <div class="nav-foot">AURA LABS · BUILD 01</div>
+</nav>
+<div class="scrim" id="scrim"></div>
+<div class="toast" id="toast"></div>
+
+<div class="gesture-tutorial" id="gestureTutorial" role="dialog" aria-modal="true" aria-labelledby="tutTitle">
+  <div class="tut-card">
+    <div class="eyebrow">GESTURE CONTROL</div>
+    <h2 id="tutTitle">HOW TO USE</h2>
+    <ol class="tut-steps">
+      <li><span class="tut-ico">☝️</span><div><b>POINT</b><small>Hold your hand up to the front camera and move your index finger to steer the cursor.</small></div></li>
+      <li><span class="tut-ico">🤏</span><div><b>PINCH TO CLICK</b><small>Touch your thumb and index finger together, then let go. Hold the pinch and move your hand up or down to scroll.</small></div></li>
+      <li><span class="tut-ico">👋</span><div><b>SWIPE</b><small>Inside a module, open your palm and sweep it quickly left or right to switch modules.</small></div></li>
+    </ol>
+    <div class="tut-privacy"><b>🔒 SAFETY NOTE</b><span>Your camera video and hand data stay on this phone. Nothing is recorded, saved, uploaded or sent anywhere.</span></div>
+    <div class="tut-actions">
+      <button id="tutOk">GOT IT</button>
+      <button id="tutNever" class="tut-secondary">DON'T SHOW AGAIN</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+<script src="js/gesture.js"></script>
+</body>
+</html>
